@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "purplevisuals",
+  "version": "${version}",
+  "name": "Purple Visuals",
+  "description": "Фиолетовый прицел с состояниями, кружок кулдауна и свечение полного алмазного сета.",
+  "environment": "client",
+  "entrypoints": { "client": [ "com.purplevisuals.PurpleVisualsClient" ] },
+  "mixins": [ { "config": "purplevisuals.mixins.json", "environment": "client" } ],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
